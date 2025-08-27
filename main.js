@@ -84,5 +84,10 @@ function idInvalidCardCompanies(invalidCards) {
 }
 console.log(idInvalidCardCompanies(batch));
 console.log(idInvalidCardCompanies(findInvalidCards(batch)));
+console.log('task complete');
+
+ 
+
+
 
 
